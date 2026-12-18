@@ -76,8 +76,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/gitbutlerapp/gitbutler.git
-        tag: release/0.23.5
-        commit: 2ca3b716234f6457b28a4b65b16ef413802b78d4
+        tag: release/0.23.6
+        commit: 1f18067679c7d43b8167a95b07777439e53a9a88
         x-checker-data:
           type: json
           url: https://api.github.com/repos/gitbutlerapp/gitbutler/releases/latest
