@@ -38,8 +38,8 @@ modules:
       - NO_TCLTK=1
     sources:
       - type: archive
-        url: https://www.kernel.org/pub/software/scm/git/git-2.56.1.tar.gz
-        sha256: fd0c0495427dc9ac445fdced8e36bb5eb6f233a14da5db3c6dfd8dcfa7f85761
+        url: https://www.kernel.org/pub/software/scm/git/git-2.98.0.tar.gz
+        sha256: c11dc31fe699c007d646d1d109be63afceb6da1e0c33b71b6e0e7bab4b95bca7
         x-checker-data:
           type: anitya
           project-id: 5350
@@ -76,8 +76,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/gitbutlerapp/gitbutler.git
-        tag: release/0.23.5
-        commit: 2ca3b716234f6457b28a4b65b16ef413802b78d4
+        tag: release/0.23.7
+        commit: 262451e6c2a4cbc7aacc591aa047e65e5792ffb5
         x-checker-data:
           type: json
           url: https://api.github.com/repos/gitbutlerapp/gitbutler/releases/latest
